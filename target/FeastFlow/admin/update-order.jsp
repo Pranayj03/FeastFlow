@@ -1,0 +1,1 @@
+<%@ page import="java.sql.*,com.feastflow.util.*" %><%if(!Auth.admin(request)){response.sendError(403);return;}try(Connection c=DB.get();PreparedStatement p=c.prepareStatement("UPDATE orders SET status=? WHERE id=?")){p.setString(1,request.getParameter("status"));p.setLong(2,Long.parseLong(request.getParameter("id")));p.executeUpdate();}response.sendRedirect("orders.jsp");%>

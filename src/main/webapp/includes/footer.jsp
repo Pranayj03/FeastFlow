@@ -1,0 +1,1 @@
+<footer class="footer"><a class="brand" href="index.jsp"><span class="brand-mark">f.</span> feast<span>flow</span></a><p>Good food. Good mood. Delivered with love.</p><small>© 2026 FeastFlow · Made for food lovers</small></footer>
