@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FeastFlow — Food Ordering & Delivery
 
 A JSP/Servlet + MySQL restaurant ordering application for Apache Tomcat 9 (Java 11+).
@@ -22,3 +23,7 @@ A JSP/Servlet + MySQL restaurant ordering application for Apache Tomcat 9 (Java 
 - Configure HTTPS, secure cookies, CSRF protection, rate limiting, email/SMS integrations and a payment gateway before public deployment.
 - The sample checkout records Cash on Delivery orders. It does not collect card details or process payments.
 - The Gemini API call is optional and requires network access from the Java server. AI output is only a suggestion and must be checked by an admin.
+=======
+# FeastFlow
+FeastFlow is a web-based food ordering application 
+>>>>>>> 855d11ded2dca476ca828aed9a0f3a5ce9988b88
